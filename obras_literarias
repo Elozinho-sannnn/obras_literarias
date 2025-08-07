@@ -1,0 +1,58 @@
+INSERT INTO OBRAS_LITERARIAS (
+    ID, TITULO, AUTOR, ANO_PUBLICACAO, GENERO, TEMAS, CONTEXTO_HISTORICO,
+    PERSONAGENS_PRINCIPAIS, RESUMO, IMPACTO_CULTURAL, CLASSIFICACAO, SINOPSE,
+    NUM_PAGINAS, PREMIOS, PUBLICO_ALVO, PAIS_ORIGEM, IDIOMA, PRECO, CUSTO_PRODUCAO, EDITORA
+) VALUES (
+    1, 'Clara dos Anjos', 'Lima Barreto', 1948, 'Romance', 'Preconceito racial, injustiça social, marginalização',
+    'Rio de Janeiro do início do século XX, pós-abolição', 'Clara, Cassi Jones, Joaquim dos Anjos',
+    'A obra conta a história de Clara, uma jovem mulher negra e pobre, vítima de preconceito e sedução por um homem branco de classe média.',
+    'Importante denúncia social do racismo e das desigualdades no Brasil', 'Literatura Brasileira',
+    'Clara, uma jovem ingênua, é seduzida e abandonada por Cassi Jones, enfrentando o preconceito da sociedade carioca.',
+    150, NULL, 'Adulto', 'Brasil', 'Português', 39.90, 20.00, 'Editora Mérito'
+),
+
+(
+    2, 'Olhos D''Água', 'Conceição Evaristo', 2014, 'Contos', 'Violência urbana, desigualdade de gênero e racial',
+    'Brasil contemporâneo, comunidades periféricas do século XXI', 'Personagens múltiplos (Duzu-Querença, Natalina, Cida)',
+    'Coletânea de contos que retratam a vida de mulheres negras nas periferias brasileiras, abordando resistência e ancestralidade.',
+    'Obra fundamental da literatura negra feminina brasileira', 'Literatura Contemporânea',
+    'Os contos exploram as duras realidades de mulheres negras, com poética e densidade, revelando olhares úmidos de dor e esperança.',
+    176, 1, 'Adulto', 'Brasil', 'Português', 45.50, 18.00, 'Pallas'
+),
+
+(
+    3, 'Torto Arado', 'Itamar Vieira Junior', 2019, 'Romance',
+    'Desigualdade social, relações familiares, misticismo afro-brasileiro',
+    'Nordeste brasileiro, século XX a contemporaneidade',
+    'Bibiana, Belonísia, Santa Rita Pescadeira',
+    'A história de duas irmãs unidas por um acidente na infância, explorando a vida de comunidades quilombolas e a luta por terra e identidade.',
+    'Vencedor do Prêmio Leya e um dos romances brasileiros mais aclamados da década',
+    'Literatura Contemporânea',
+    'Num acidente na infância, as irmãs Bibiana e Belonísia ficam unidas por uma cicatriz, numa narrativa que atravessa gerações no sertão baiano.',
+    264, 3, 'Adulto', 'Brasil', 'Português', 54.90, 22.50, 'Todavia'
+),
+
+
+
+(
+    4, 'Sentimento do Mundo', 'Carlos Drummond de Andrade', 1940, 'Poesia',
+    'Existencialismo, guerra, solidão, condição humana', 'Brasil/Europa no período entre-guerras',
+    'O eu lírico (voz poética)',
+    'Terceiro livro de poesias de Drummond, marcado por um tom mais sombrio e engajado, refletindo sobre a crise do mundo moderno.',
+    'Considerada uma das obras fundamentais da poesia brasileira moderna',
+    'Literatura Modernista',
+    'Coletânea poética que expressa a angústia do indivíduo frente ao mundo em transformação, com poemas como "Nosso Tempo" e "Mundo Grande".',
+    120, 0, 'Adulto', 'Brasil', 'Português', 35.90, 15.00, 'José Olympio'
+),
+
+
+(
+    5, 'Ay Kakyri Tama: Eu moro na cidade', 'Marcia Wayna Kambeba', 2018, 'Poesia',
+    'Identidade indígena, migração, urbanização, resistência cultural',
+    'Brasil contemporâneo, movimento indígena urbano do século XXI',
+    'Voz poética da autora/narradora',
+    'Obra poética que aborda a experiência dos povos indígenas nas cidades, misturando língua portuguesa e kambeba, com forte denúncia social e afirmação identitária.',
+    'Importante contribuição para a literatura indígena contemporânea',
+    'Literatura Indígena',
+    'Coletânea de poemas que expressam o sentimento de pertencimento e deslocamento do indígena na cidade grande, entre duas culturas.',
+    96, 1, 'Jovem/Adulto', 'Brasil', 'Português/Kambeba', 42.00, 18.50, 'Editora Patuá'
